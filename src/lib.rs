@@ -144,4 +144,84 @@ mod tests {
         // Assert
         assert!(matches!(res, Err(ComponentError::InvalidConfig(_))));
     }
+
+    #[test]
+    fn test_stop_entry() {
+        // Arrange
+        let mut entry = ComponentEntry::new("entry", "Test").unwrap();
+        entry.start();
+        // Act
+        entry.stop();
+        // Assert
+        assert_eq!(entry.status, EntryStatus::Stopped);
+    }
+
+    #[test]
+    fn test_add_tag() {
+        // Arrange
+        let mut entry = ComponentEntry::new("entry", "Test").unwrap();
+        // Act
+        entry.add_tag("tag1");
+        // Assert
+        assert_eq!(entry.tags.len(), 1);
+    }
+
+    #[test]
+    fn test_add_empty_tag_ignored() {
+        // Arrange
+        let mut entry = ComponentEntry::new("entry", "Test").unwrap();
+        // Act
+        entry.add_tag("");
+        // Assert
+        assert!(entry.tags.is_empty());
+    }
+
+    #[test]
+    fn test_entry_status_lifecycle() {
+        // Arrange
+        let mut entry = ComponentEntry::new("entry", "Test").unwrap();
+        // Assert initial
+        assert_eq!(entry.status, EntryStatus::Ready);
+        // Act start
+        entry.start();
+        // Assert
+        assert_eq!(entry.status, EntryStatus::Running);
+        // Act stop
+        entry.stop();
+        // Assert
+        assert_eq!(entry.status, EntryStatus::Stopped);
+    }
+
+    #[test]
+    fn test_running_count_empty() {
+        // Arrange
+        let reg = ComponentRegistry::new();
+        // Act / Assert
+        assert_eq!(reg.running_count(), 0);
+    }
+
+    #[test]
+    fn test_multiple_entries() {
+        // Arrange
+        let mut reg = ComponentRegistry::new();
+        let e1 = ComponentEntry::new("entry-1", "Entry One").unwrap();
+        let e2 = ComponentEntry::new("entry-2", "Entry Two").unwrap();
+        let e3 = ComponentEntry::new("entry-3", "Entry Three").unwrap();
+        // Act
+        reg.register(e1).unwrap();
+        reg.register(e2).unwrap();
+        reg.register(e3).unwrap();
+        // Assert
+        assert!(reg.get("entry-1").is_ok());
+        assert!(reg.get("entry-2").is_ok());
+        assert!(reg.get("entry-3").is_ok());
+    }
+
+    #[test]
+    fn test_entry_status_values() {
+        // Arrange / Assert
+        assert_eq!(EntryStatus::Ready, EntryStatus::Ready);
+        assert_eq!(EntryStatus::Running, EntryStatus::Running);
+        assert_eq!(EntryStatus::Stopped, EntryStatus::Stopped);
+    }
 }
