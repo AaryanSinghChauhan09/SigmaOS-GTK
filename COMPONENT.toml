@@ -6,6 +6,6 @@ description = "GTK native toolkit integration for SigmaOS"
 
 [consolidation]
 status = "consolidated"
-into = "SigmaOS-GTK-"
+into = "SigmaOS-gtk4"
 date = "2026-12-04"
-note = "Template scaffold merged into SigmaOS-GTK- (sigma_hub family plan); repo archived (reversible via unarchive)."
+note = "Template scaffold merged into SigmaOS-gtk4 (sigma_hub family plan); repo archived (reversible via unarchive)."
