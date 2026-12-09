@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-GTK
 - **Description:** GTK native toolkit integration for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~437 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~828 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** Add GResource manifest parser: sections, files, aliases, path lookup (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
