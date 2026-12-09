@@ -1,5 +1,9 @@
 #![forbid(unsafe_code)]
 //! GTK native toolkit integration for SigmaOS
+
+/// GResource `.gresource.xml` manifest parser and path lookup.
+pub mod gresource;
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
