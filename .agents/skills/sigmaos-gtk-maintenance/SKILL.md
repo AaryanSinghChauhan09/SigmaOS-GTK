@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gtk-maintenance
-description: Maintain SigmaOS-GTK (system): GTK native toolkit integration for SigmaOS
+description: "Maintain SigmaOS-GTK (system): GTK native toolkit integration for SigmaOS"
 ---
 
 # SigmaOS-GTK Maintenance & Parity Skill
