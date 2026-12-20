@@ -16,8 +16,8 @@ GPL-3.0-or-later
 
 Related SigmaOS **platform** repositories:
 
-- [SigmaOS-avalonia](../SigmaOS-avalonia/README.md) — Avalonia UI cross-platform .NET GUI integration for SigmaOS
-- [SigmaOS-compose-multiplatform](../SigmaOS-compose-multiplatform/README.md) — Compose Multiplatform declarative UI runtime for SigmaOS
-- [SigmaOS-electron](../SigmaOS-electron/README.md) — Electron desktop web application runtime for SigmaOS
-- [SigmaOS-elm-ui](../SigmaOS-elm-ui/README.md) — Elm UI declarative layout engine integration for SigmaOS
-- [SigmaOS-flet](../SigmaOS-flet/README.md) — Flet Python Flutter UI framework integration for SigmaOS
+- [SigmaOS-avalonia](https://github.com/AaryanSinghChauhan09/SigmaOS-avalonia) — Avalonia UI cross-platform .NET GUI integration for SigmaOS
+- [SigmaOS-compose-multiplatform](https://github.com/AaryanSinghChauhan09/SigmaOS-compose-multiplatform) — Compose Multiplatform declarative UI runtime for SigmaOS
+- [SigmaOS-electron](https://github.com/AaryanSinghChauhan09/SigmaOS-electron) — Electron desktop web application runtime for SigmaOS
+- [SigmaOS-elm-ui](https://github.com/AaryanSinghChauhan09/SigmaOS-elm-ui) — Elm UI declarative layout engine integration for SigmaOS
+- [SigmaOS-flet](https://github.com/AaryanSinghChauhan09/SigmaOS-flet) — Flet Python Flutter UI framework integration for SigmaOS
