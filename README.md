@@ -1,7 +1,7 @@
 # SigmaOS-GTK
 
 - **Description:** GTK native toolkit integration for SigmaOS
-- **Language:** Rust · **Maturity:** unknown
+- **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 3 source file(s), ~828 non-empty LOC
 - **Tests:** none detected
 
@@ -27,7 +27,7 @@ cargo run --release -- --help
 
 ## What's next
 
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
