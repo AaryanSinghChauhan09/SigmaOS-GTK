@@ -3,6 +3,7 @@ name = "SigmaOS-gtk"
 version = "0.1.0"
 category = "platform"
 description = "GTK native toolkit integration for SigmaOS"
+license = "GPL-3.0-or-later"
 
 [consolidation]
 status = "consolidated"
